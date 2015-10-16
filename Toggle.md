@@ -1,0 +1,1 @@
+In order to toggle the visibility of the counter, a keybinding is registered to help with that. Default button is G, but thats configurable in the Controls menu.
