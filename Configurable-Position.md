@@ -4,9 +4,7 @@ In order to change the position of the FPS counter, you have to ways to do so:
 a. In the main menu, go to Mods, find TbscFPS and click on it.
 b. Go to the config option.
 c. In there, you need to input a string. Valid strings are:
-    topLeft    topMiddle   topRight
-  centerLeft              centerRight
-  bottomLeft bottomMiddle bottomRight
+https://i.gyazo.com/c1111f1bdfe44dd38fef79eacdc619e1.png
 d. Click save and you're done!
 
 2) Change using the config file
